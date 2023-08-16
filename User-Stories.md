@@ -86,7 +86,7 @@
     * I will still be on the “Project” page.
 
 
-## Project Sections
+## Sections/Column
 
 ### Create Sections
 
