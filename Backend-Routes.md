@@ -91,3 +91,42 @@ Deletes an existing project section
 
 * Method: “DELETE”
 * URL: “api/sections/<int:id>”
+
+
+
+## CARDS
+
+### GET ALL SECTION CARD BY SECTION ID
+
+Returns all section cards
+
+* Method: “GET”
+* URL: “api/sections/<int:id>/card”
+
+### GET A SECTION CARD DETAILS BY ITS ID
+
+Returns the details of a card by its ID
+
+* Method: “GET”
+* URL: “api/cards/<int:id>”
+
+### CREATE A CARD
+
+Creates and returns a new card
+
+* Method: “POST”
+* URL: “api/sections/<int:id>/cards”
+
+### EDIT A CARD
+
+Updates and returns an existing card
+
+* Method: “PUT”
+* URL: “api/cards/<int:id>”
+
+### DELETE A CARD
+
+Deletes an existing card
+
+* Method: “DELETE”
+* URL: “api/cards/<int:id>”
