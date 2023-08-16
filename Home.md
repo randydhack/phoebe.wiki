@@ -6,4 +6,6 @@
 [Features List](https://github.com/randydhack/phoebe/wiki/Features)
 > Feature document outlining 4 MVP feature as well as any additional features
 
+[User Stories](https://github.com/randydhack/phoebe/wiki/User-Stories)
+> Lets users know the experience from the users POV
 
