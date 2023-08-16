@@ -86,6 +86,11 @@
 
 ## Sections/Column
 
+### Viewing Sections
+
+* As a project owner or as a member
+    * I want to be able to view all the sections/columns associated with the Project board.
+
 ### Create Sections
 
 * As a project owner, I want to be able to create a task by clicking on the “Add section” button on the project board.
