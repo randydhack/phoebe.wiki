@@ -88,7 +88,7 @@
 
 ### Viewing Sections
 
-* As a project owner or as a member
+* As a project owner or as a member.
     * I want to be able to view all the sections/columns associated with the Project board.
 
 ### Create Sections
@@ -112,7 +112,58 @@
 
 ## Cards Within Project Tasks
 
+### Viewing a Card
+
+* As a project owner or as a member, I want to be able to view the card by clicking on the task without a modal opening.
+  * When I am on the card `/section/id/card/id`
+    * I want to be able to see the card name, creator, description, and comment section.
+
 ### Create a Card
+
+* As a project owner or as a member, I want to be able to create a card by clicking on the "Add Task" button in the section and the form slides out from the side.
+   * I want be able to add a name to the task and a optional description. 
+
+### Updating a Card
+
+* As a project owner or as a member, I want to be able to create a card by clicking on the "Add Task" button in the section and a modal appears.
+   * When clicking on the task:
+     * I want to be able to change the name without a modal opening.
+     * I want the edit page to slide from the side and open where I can edit the name and description.
+   * When on the edit page:
+     * I want to be able to select where to move the card to another section/column.
+   * When holding down left click on the task: (Bonus)
+     * I want to be able to drag and drop the task to any section of the project. 
+
+
+### Deleting a Card
+
+* As a project owner or as a member, I want to be able to create a card by clicking on the "More Options" button.
+  * I want to be able to delete the card without any confirmation.
+
+
+## Comments
+
+### Viewing Comments
+
+* As a project owner or as a member, I want to be able to view all comments for each card.
+  * I want to see who messaged and have a timestamp displayed next to their name.
+
+### Creating Comments
+
+* As a project owner or as a member, I want to be able to create a comment for any cards.
+  * I can click on the text input field to create and send a message.
+
+### Updating Comments
+
+* As a project owner or as a member, I want to be able to update only my own comments by clicking on the edit button.
+  * I want the field to have the original comment upon on clicking edit.
+  * I want to be able to cancel or confirm updates.
+
+### Deleting Comments
+
+* As a project owner or as a member, I want to be able to delete my own comments by clicking on the edit button.
+  * I want to delete the comment without any confirmation.
+
 
 
 
