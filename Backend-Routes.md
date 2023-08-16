@@ -130,3 +130,41 @@ Deletes an existing card
 
 * Method: “DELETE”
 * URL: “api/cards/<int:id>”
+
+
+## Comments
+
+### GET All COMMENTS
+
+Returns comments
+
+* Method: “GET”
+* URL: “api/cards/<id>/comments”
+
+### GET A COMMENT BY ITS ID
+
+Returns the details of a comment by its ID
+
+* Method: “GET”
+* URL: “api/comments/id”
+
+### CREATE A COMMENT
+
+Creates and returns a comment
+
+* Method: “POST”
+* URL: “api/cards/<int:id>/comment”
+
+### EDIT A COMMENT
+
+Updates and returns a comment
+
+* Method: “PUT”
+* URL: “api/comments/id”
+
+### DELETE A COMMENT
+
+Deletes an existing comment
+
+* Method: “DELETE”
+* URL: “api/comments/<int:id>”
