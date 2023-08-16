@@ -9,3 +9,5 @@
 [User Stories](https://github.com/randydhack/phoebe/wiki/User-Stories)
 > Lets users know the experience from the users POV
 
+[Backend Routes](https://github.com/randydhack/phoebe/wiki/Backend-Routes)
+> All API Routes that is used to interact with the database in the backend
