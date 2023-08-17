@@ -1,1 +1,1 @@
-<img width="578" alt="image" src="https://github.com/randydhack/phoebe/assets/113399691/f75e721f-7b7a-4992-a1bd-fa1945c28d29">
+<img width="716" alt="image" src="https://github.com/randydhack/phoebe/assets/113399691/377ed7b5-5031-4701-ba74-6e1338ad6f83">
